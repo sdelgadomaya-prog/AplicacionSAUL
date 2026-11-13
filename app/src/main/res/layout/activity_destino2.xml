@@ -1,0 +1,20 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#E0F2F1"
+    android:padding="25dp">
+
+    <!--mensaje al terminar los 5 segundos -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="¡Han pasado los % segundoss!"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#00897B"
+        android:gravity="center"/>
+
+</LinearLayout>

@@ -1,0 +1,39 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#F0F4F8">
+
+    <!--título de la pantalla -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Abrir pagina WEB"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#17365D"
+        android:gravity="center"/>
+
+    <!--caja url-->
+    <EditText
+        android:id="@+id/cajaUrl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Introduce una URL"
+        android:inputType="textUri"
+        android:layout_marginTop="25dp"/>
+
+    <!--caja del boton para abrir el link -->
+    <Button
+        android:id="@+id/botonAbrir"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Abrir URL"
+        android:textAllCaps="false"
+        android:backgroundTint="#00897B"
+        android:layout_marginTop="20dp"/>
+
+</LinearLayout>

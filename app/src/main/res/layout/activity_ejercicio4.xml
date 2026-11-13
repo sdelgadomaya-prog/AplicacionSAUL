@@ -1,0 +1,87 @@
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <!--fila 1: cuadrados superiores -->
+    <!--arriba izquierda -->
+    <FrameLayout
+        android:layout_width="105dp"
+        android:layout_height="105dp"
+        android:layout_gravity="top|start"
+        android:layout_marginTop="95dp"
+        android:layout_marginStart="35dp"
+        android:background="#2D9C90"/>
+
+    <!--arriba centro -->
+    <FrameLayout
+        android:layout_width="105dp"
+        android:layout_height="105dp"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="95dp"
+        android:background="#4CAF50"/>
+
+    <!--arriba derecha -->
+    <FrameLayout
+        android:layout_width="105dp"
+        android:layout_height="105dp"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="95dp"
+        android:layout_marginEnd="35dp"
+        android:background="#8BC34A"/>
+
+
+    <!--fila 2: cuadrados centrales -->
+    <!--centro izquierda -->
+    <FrameLayout
+        android:layout_width="105dp"
+        android:layout_height="105dp"
+        android:layout_gravity="center_vertical|start"
+        android:layout_marginStart="35dp"
+        android:background="#673AB7"/>
+
+    <!--centro -->
+    <FrameLayout
+        android:layout_width="105dp"
+        android:layout_height="105dp"
+        android:layout_gravity="center"
+        android:background="#4054B2"/>
+
+    <!--centro derecha -->
+    <FrameLayout
+        android:layout_width="105dp"
+        android:layout_height="105dp"
+        android:layout_gravity="center_vertical|end"
+        android:layout_marginEnd="35dp"
+        android:background="#3295ED"/>
+
+
+    <!--fila 3: cuadrados inferiores -->
+    <!--abajo izquierda -->
+    <FrameLayout
+        android:layout_width="105dp"
+        android:layout_height="105dp"
+        android:layout_gravity="bottom|start"
+        android:layout_marginBottom="95dp"
+        android:layout_marginStart="35dp"
+        android:background="#ED155B"/>
+
+    <!--abajo centro -->
+    <FrameLayout
+        android:layout_width="105dp"
+        android:layout_height="105dp"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="95dp"
+        android:background="#F44336"/>
+
+    <!--abajo derecha -->
+    <FrameLayout
+        android:layout_width="105dp"
+        android:layout_height="105dp"
+        android:layout_gravity="bottom|end"
+        android:layout_marginBottom="95dp"
+        android:layout_marginEnd="35dp"
+        android:background="#ECA48F"/>
+
+</FrameLayout>

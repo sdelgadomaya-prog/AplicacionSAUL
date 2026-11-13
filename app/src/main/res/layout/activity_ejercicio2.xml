@@ -1,0 +1,30 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="25dp"
+    android:background="#F0F4F8">
+
+    <!--título de la pantalla -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="EJERCICIO 2"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:textColor="#17365D"
+        android:gravity="center"/>
+
+    <!--botón que inicia los 10 segundos -->
+    <Button
+        android:id="@+id/botonIniciar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Abrir en 5 segundos"
+        android:textAllCaps="false"
+        android:backgroundTint="#2563EB"
+        android:layout_marginTop="25dp"/>
+
+</LinearLayout>

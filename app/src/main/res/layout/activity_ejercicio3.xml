@@ -1,0 +1,62 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal">
+
+    <!--parte izquierda de color azul -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="10dp"
+        android:background="#2563EB">
+
+        <!--tres botones colocados verticalmente -->
+        <Button
+            android:id="@+id/botonPantalla1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pantalla 1"
+            android:textAllCaps="false"/>
+
+        <Button
+            android:id="@+id/botonPantalla2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pantalla 2"
+            android:textAllCaps="false"/>
+
+        <Button
+            android:id="@+id/botonPantalla3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pantalla 3"
+            android:textAllCaps="false"/>
+
+    </LinearLayout>
+
+    <!--parte derecha de color blanco -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="10dp"
+        android:background="#FFFFFF">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="EJERCICIO 3"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#17365D"
+            android:gravity="center"/>
+
+    </LinearLayout>
+
+</LinearLayout>
